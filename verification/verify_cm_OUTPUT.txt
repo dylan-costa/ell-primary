@@ -1,0 +1,99 @@
+==== Part A: lemmas and examples of Sections 5.1-5.4, from the definitions ====
+PASS Lemma 5.1 (lem-cartanstabilizer) and Lemma 5.2 (lem-noncartanstabilizer): which matrices fix v, how many, and when one exists : all l^n <= 49, l <= 7, 13 orders: 80727504 Cartan and 95449380 non-Cartan (matrix, v) pairs, 0 failures
+PASS Lemma 5.2 (lem-noncartanstabilizer), last statement: a non-Cartan matrix fixing a primitive v has a^2+ab phi-delta b^2 = 1 and det = -1 mod l : l^n <= 27, 13 orders: 20998 (matrix, v) pairs, 0 failures
+PASS Lemma 5.1 (lem-cartanstabilizer), Moreover : in the split cases Delta(1, r) = 0 has solutions modulo l^n, n <= 4
+PASS Lemma 5.4 (lem-kernelcm) : the kernel is Cartan and isomorphic to (Z/l)^2 when l^n >= 3; l <= 7, l^(n+1) <= 343, 13 orders: 130 cases
+PASS Example 5.5 (ex-cmkernel2) : D = -12, l = 2: |G_1| = 2, |G_2| = 16, |ker| = 8, gamma in ker, |C(4)| = 8, gamma not Cartan
+PASS Example 5.5 (ex-cmkernel2), the trace argument : traces mod 4 of the Cartan matrices = Id mod 2: { 2 }, trace of gamma = 0
+PASS Proposition 5.21 (prop-cmsplit2), N = 1 : N(Z/2Z) = {I, gamma} with gamma fixing (0,1) for D = -7, and {I, J} with J fixing (1,1) for D = -28
+PASS Theorem 5.30 (thm-cmmainp2), D = -16, s = N = 1 : N(Z/2Z) = {I, I+J} has order 2 (delta = -4, phi = 0, gamma = I mod 2)
+PASS Lemma 5.6 (lem-kernelstabilizer) : l <= 5, l^N <= 125, 13 orders: 939900 (v, k) checks, 0 failures
+PASS Lemmas 5.9, 5.10 (lem-maxelladicvaluation, lem-maxelladicvaluation2): the value of M : the lemmas agree with a search mod l^12 for 12 primes and 13 orders
+PASS Remark 5.20 (rem-cmcutoff): for l >= 5, M = 0, 1, oo according to the Legendre symbol (D/l) : 10 primes, 13 orders
+PASS Example 5.7 (ex-cmavalues) : D = -12, l = 3, v = (1,0): |G_1| = 12, |K_{3,1} cap S_P| = 3
+PASS Example 5.14 (ex-cmavalues2) : [Q(T):Q] = 324
+PASS Example 5.13 (ex-cmstrict), the table : degrees for N = 1..4: v=(1,1): [ 4, 24, 216, 1944 ], v=(1,4): [ 4, 12, 72, 648 ], v=(1,22): [ 4, 12, 36, 108 ], kappa = [ 1, 2, 5 ]
+PASS Example 5.13 (ex-cmstrict), the formula : 4*3^(N-1) if N <= kappa and 8*3^(2N-2-kappa) if N > kappa
+PASS Theorem 5.11 (thm-cmbounds), Lemma 5.12 (lem-cmlift), Theorem 5.17 (thm-cmstab) on the full normalizers : l^N <= 32, 27, 25 and 13 orders: 136325 checks, 0 failures
+PASS Proposition 5.22 (prop-cmellodd), from the definitions : |G_1|, g and m for N_s, N_ns, N_r, N_r^(2), N_r^(2)': l = 5 with N <= 2, l = 7, 11 with N = 1
+==== Part B: the CM images and their degree data (../CM_results) ====
+Loading "ellprimaryCM_Ss_ell2.txt"
+Loading "ellprimaryCM_Ss_ell3.txt"
+Loading "ellprimaryCM_Ss_ell5.txt"
+Loading "ellprimaryCM_Ss_ell7.txt"
+Loading "ellprimaryCM_Ss_ell11.txt"
+Loading "ellprimaryCM_Ss_ell13.txt"
+Loading "ellprimaryCM_Ss_ell17.txt"
+Loading "ellprimaryCM_Ss_ell19.txt"
+Loading "ellprimaryCM_Ss_ell23.txt"
+Loading "ellprimaryCM_Ss_ell43.txt"
+PASS Lemmas 5.9, 5.10 (lem-maxelladicvaluation, lem-maxelladicvaluation2), the data : the value of M stored with every image of the data (10 primes) is the one the lemmas give
+PASS Theorem 4.2 (thm-cmclass), the number of CM images : 34 for l = 2, 28 for l = 3
+PASS Table 11 (tab-cmimages), l = 2 : d, M, |G_d| and n(G) match for all 34 images
+PASS Table 11 (tab-cmimages), l = 3 : d, M, |G_d| and n(G) match for all 28 images
+PASS Definition 5.19 (def-ncm), n^CM(Q,2) = 5 : computed 5
+PASS Definition 5.19 (def-ncm), n^CM(Q,3) = 4 : computed 4
+PASS Corollary 5.16 (cor-cmrows), l = 2 : g = m = |G_d| l^(2(N-d)-min(M,N-s)) for s >= d: 1458 sets
+PASS Corollary 5.16 (cor-cmrows), M = 0, l = 2 : every T with s >= d has degree |G_d| l^(2(N-d)): 360 sets
+PASS Theorem 5.17 (thm-cmstab), l = 2 : the set at level N+1 is l^2 times the set at level N once N >= max(s,d)+M: 1306 steps
+PASS Corollary 5.18 (cor-cmcutoff), l = 2 : every computed set is rebuilt from the levels N <= n(G): 2080 sets
+PASS the data for l = 2 go beyond the cutoff n(G) : levels computed up to 10
+PASS Corollary 5.16 (cor-cmrows), l = 3 : g = m = |G_d| l^(2(N-d)-min(M,N-s)) for s >= d: 597 sets
+PASS Corollary 5.16 (cor-cmrows), M = 0, l = 3 : every T with s >= d has degree |G_d| l^(2(N-d)): 168 sets
+PASS Theorem 5.17 (thm-cmstab), l = 3 : the set at level N+1 is l^2 times the set at level N once N >= max(s,d)+M: 400 steps
+PASS Corollary 5.18 (cor-cmcutoff), l = 3 : every computed set is rebuilt from the levels N <= n(G): 753 sets
+PASS the data for l = 3 go beyond the cutoff n(G) : levels computed up to 8
+PASS Proposition 5.21 (prop-cmsplit2), the degree sets : all computed sets of 2.0.s-1.1.1 and 2.2.s-1.1.1 and the values g = m
+PASS Proposition 5.21 (prop-cmsplit2), proof : g_{0,2} for D = -7, -28: 4, 4; g_{1,2}: 4, 8
+PASS Proposition 5.22 (prop-cmellodd), l = 3, the images of Table 3 : all computed sets equal the closed forms
+PASS Proposition 5.22 (prop-cmellodd), l = 5 : d = 1 and every computed set equals the closed form, types [ Nns, Nns3, Ns ]
+PASS Proposition 5.22 (prop-cmellodd), l = 7 : d = 1 and every computed set equals the closed form, types [ Nns, Nr, Nr2A, Nr2B, Ns, Ns3 ]
+PASS Proposition 5.22 (prop-cmellodd), l = 11 : d = 1 and every computed set equals the closed form, types [ Nns, Nns3, Nr, Nr2A, Nr2B, Ns ]
+PASS Proposition 5.22 (prop-cmellodd), l = 13 : d = 1 and every computed set equals the closed form, types [ Nns, Ns, Ns3 ]
+PASS Proposition 5.22 (prop-cmellodd), l = 17 : d = 1 and every computed set equals the closed form, types [ Nns, Ns ]
+PASS Proposition 5.22 (prop-cmellodd), l = 19 : d = 1 and every computed set equals the closed form, types [ Nns, Nr, Nr2A, Nr2B, Ns ]
+PASS Proposition 5.22 (prop-cmellodd), l = 23 : d = 1 and every computed set equals the closed form, types [ Nns, Nns3, Ns ]
+PASS Proposition 5.22 (prop-cmellodd), l = 43 : d = 1 and every computed set equals the closed form, types [ Nns, Nr, Nr2A, Nr2B, Ns, Ns3 ]
+PASS Table 12 (tab-cm2), g^CM_{s,N}(Q,2) : all 20 entries match
+PASS Table 13 (tab-cm3), g^CM_{s,N}(Q,3) : all 14 entries match
+PASS Remark 5.27 (rem-mindeg), the CM tables : m^CM_{s,N}(Q,2), m^CM_{s,N}(Q,3) match, and m differs from g exactly at the starred entries
+PASS Theorem 5.24 (thm-cmmain) and Theorem 1.5 (thm-mainintro3), l = 2: the closed forms : g^CM_{s,N}(Q,2) equals the closed form for all 0 <= s <= N <= 30
+PASS Theorem 5.24 (thm-cmmain) and Theorem 1.5 (thm-mainintro3), l = 3: the closed forms : g^CM_{s,N}(Q,3) equals the closed form for all 0 <= s <= N <= 30
+PASS Theorem 5.24 (thm-cmmain), proof, (5) (eq-cmlower), l = 2 : the lower bound divides g^CM_{s,N}(Q,2) for N <= 30
+PASS Remark 5.25 (rem-cmgrowth), l = 2 : the three-case formula is strictly smaller exactly when s >= 4 and N >= s+2 (325 pairs); g^CM_{4,6} = 2^9, 2 g^CM_{4,5} = 2^8
+PASS Theorem 5.24 (thm-cmmain), proof, (5) (eq-cmlower), l = 3 : the lower bound divides g^CM_{s,N}(Q,3) for N <= 30
+PASS Remark 5.25 (rem-cmgrowth), l = 3 : the three-case formula equals g^CM_{s,N}(Q,3) for all N <= 30
+PASS Theorem 5.24 (thm-cmmain), proof for l = 2 : d <= 3 and a >= 2d-1 for every row of Table 11, except 2.2.ns7-4.4.* and 2.2.ns7-16.4.* (a = 2d-2, M = 1)
+PASS Theorem 5.24 (thm-cmmain), l = 2: attained : m^CM_{s,N}(Q,2) = g^CM_{s,N}(Q,2) for all s <= N <= 30
+PASS Table 14 (tab-cmge5) : all primes 5 <= l < 20000, all s <= N <= 5 (6 ramified, 2248 generic, 4 all inert, 2 all split)
+PASS Theorem 5.24 (thm-cmmain), l >= 5: the closed forms of g and m : they equal the gcd and the minimum over all types, primes < 20000, N <= 5
+PASS Remark 5.25 (rem-cmgrowth), l >= 5 : the three-case formula divides g^CM_{s,N}, and equals it exactly when l is not all inert (primes < 20000)
+PASS Table 14 (tab-cmge5), caption : smallest all inert primes [ 3167, 8543, 14423 ], smallest all split primes [ 15073, 18313 ]
+PASS Theorem 1.5 (thm-mainintro3), the example for generic l : g = m = 2(l-1)l^(N-1) for s = 0 (first 200 generic primes, N <= 5)
+PASS Table 15 (tab-cm9-6-1) : all 14 entries match
+PASS Remark 5.26 (rem-cmdata) : 3.1.ns-9.6.1 attains g^CM_{s,N}(Q,3) exactly when N <= s+1 or (s,N) = (0,2)
+PASS Corollary 5.28 (cor-cmpoints), l = 2 : b^CM = 2^N for N >= 4, attained by 2.0.s-1.1.1
+PASS Corollary 5.28 (cor-cmpoints), l = 3 : b^CM = 3^(N-1), the gcd of 4*3^(N-1) (3.0.s-1.1.1) and 3^(2N-2) (3.1.ns-3.2.*)
+PASS Corollary 5.28 (cor-cmpoints), l >= 5 : b^CM by the type of l, attained when l divides no discriminant
+PASS Corollary 5.29 (cor-cmfield) : nu_l(g^CM_{0,N}) = N for l = 2 and N >= 4, 2N-2 for all inert l, N-1 otherwise
+PASS Theorem 5.30 (thm-cmmainp2), l = 2 : the gcd over each case equals the stated bound, 1 <= s <= N <= 20
+PASS Table 16 (tab-cmp2witness), l = 2 : each listed image attains the bound (g = m = bound)
+PASS Theorem 5.30 (thm-cmmainp2), l = 3 : the gcd over each case equals the stated bound, 1 <= s <= N <= 20
+PASS Table 16 (tab-cmp2witness), l = 3 : each listed image attains the bound (g = m = bound)
+PASS Theorem 5.30 (thm-cmmainp2), l >= 5 : the bound for each Legendre symbol and the j = 0 exception, attained, and one degree when (D/l) = -1 (first 300 primes, N <= 5)
+==== Part C: the explicit CM curves ====
+PASS Example 5.5 (ex-cmkernel2) : y^2 = x^3 - 15x + 22 has CM discriminant -12 and is the curve of image 2.2.ns5-1.1.1 in the data
+PASS Example 5.7 (ex-cmavalues) : y^2 = x^3 - 15x - 22 has CM discriminant -12 and is the curve of image 3.1.ns-1.1.1 in the data
+PASS Example 5.13 (ex-cmstrict) : y^2 = x^3 - 4320x + 96768 has CM discriminant -8 and is the curve of image 3.0.s-1.1.1 in the data
+PASS Table 16 (tab-cmp2witness), D = -7 : y^2 = x^3 - 1715x + 33614 has CM discriminant -7 and is the curve of image 2.0.s-1.1.1 in the data
+PASS The model for D = -28 (ellprimaryCM.m) : y^2 = x^3 - 29155x + 1915998 has CM discriminant -28 and is the curve of image 2.2.s-1.1.1 in the data
+PASS Remark 5.26 (rem-cmdata) and Table 16 : y^2 = x^3 + 16 has CM discriminant -3 and is the curve of image 3.1.ns-9.6.1 in the data
+PASS Table 16 (tab-cmp2witness) : y^2 = x^3 - x has CM discriminant -4 and is the curve of image 2.2.ns7-4.4.4 in the data
+PASS Table 16 (tab-cmp2witness) : y^2 = x^3 - 11x + 14 has CM discriminant -16 and is the curve of image 2.4.ns7-8.2.2 in the data
+PASS Table 16 (tab-cmp2witness) : y^2 = x^3 - 480x + 4048 has CM discriminant -27 and is the curve of image 3.3.ns-3.2.1 in the data
+PASS Theorem 5.30 (thm-cmmainp2), the j-invariants : j = -3375, 16581375, 287496, 8000, -32768, -12288000 have CM discriminants -7, -28, -16, -8, -11, -27
+PASS Theorem 4.2 (thm-cmclass), the 13 orders of class number one : Delta_K f^2 = -3, -4, -7, -8, -11, -12, -16, -19, -27, -28, -43, -67, -163
+PASS The curves of all CM images : for every image in the data (10 primes) the twist t of the model for D has CM discriminant D
+PASS tables_cm_OUTPUT.txt : the printed tables of g and m agree with the ones computed here, all 10 primes
+
+CM part of the paper: 84 passed, 0 failed (221 seconds)

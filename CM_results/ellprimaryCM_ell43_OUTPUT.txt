@@ -1,0 +1,184 @@
+-43 : -1 --- 43.1.ns-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=1  predicted growth 43^2
+-43 : 1 --- 43.1.ns-43.2.1   d=1 (label level 43)  N0=1  M=2  M_delta=1  predicted growth 43^2
+-43 : -43 --- 43.1.ns-43.2.2   d=1 (label level 43)  N0=1  M=2  M_delta=1  predicted growth 43^2
+-3 : 1 --- 43.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 43^1
+-3 : 1849 --- 43.0.s-43.3.1   d=1 (label level 43)  N0=1  M=2  M_delta=oo  predicted growth 43^1
+-4 : 1 --- 43.0.ns-1.1.1   d=1 (label level 1)  N0=0  M=1  M_delta=0  predicted growth 43^2
+-7 : 1 --- 43.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 43^1
+-8 : 1 --- 43.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 43^1
+-11 : 1 --- 43.0.ns-1.1.1   d=1 (label level 1)  N0=0  M=1  M_delta=0  predicted growth 43^2
+-12 : 1 --- 43.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 43^1
+-16 : 1 --- 43.0.ns-1.1.1   d=1 (label level 1)  N0=0  M=1  M_delta=0  predicted growth 43^2
+-19 : 1 --- 43.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 43^1
+-27 : 1 --- 43.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 43^1
+-28 : 1 --- 43.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 43^1
+-67 : 1 --- 43.0.ns-1.1.1   d=1 (label level 1)  N0=0  M=1  M_delta=0  predicted growth 43^2
+-163 : 1 --- 43.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 43^1
+
+All 43-adic images computed at least up to level 43^1 (n^CM(Q,43) = 2).
+
+43.1.ns-1.1.1 (D=-43) - 1.844
+=== -43 : -1 --- 43.1.ns-1.1.1  (d=1, M=2, levels 1..1, 1.844 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 1849)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  g_{s,N}(G):
+    s=0: [ 2*3*7 ]
+    s=1: [ 2^2*3*7*43 ]
+43.1.ns-43.2.1 (D=-43) - 2.000
+=== -43 : 1 --- 43.1.ns-43.2.1  (d=1, M=2, levels 1..1, 2.000 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 1849)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  g_{s,N}(G):
+    s=0: [ 3*7 ]
+    s=1: [ 2*3*7*43 ]
+43.1.ns-43.2.2 (D=-43) - 2.016
+=== -43 : -43 --- 43.1.ns-43.2.2  (d=1, M=2, levels 1..1, 2.016 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 1849)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  g_{s,N}(G):
+    s=0: [ 3*7 ]
+    s=1: [ 2*3*7*43 ]
+43.0.s-1.1.1 (D=-3) - 2.953
+=== -3 : 1 --- 43.0.s-1.1.1  (d=1, M=2, levels 1..1, 2.953 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 43)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3*7 ]
+    s=1: [ 2^3*3^2*7^2 ]
+43.0.s-43.3.1 (D=-3) - 1.625
+=== -3 : 1849 --- 43.0.s-43.3.1  (d=1, M=2, levels 1..1, 1.625 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 43)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3*7 ]
+    s=1: [ 2^3*3*7^2 ]
+43.0.ns-1.1.1 (D=-4) - 1.890
+=== -4 : 1 --- 43.0.ns-1.1.1  (d=1, M=1, levels 1..1, 1.890 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 1849)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.ns-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^3*3*7*11 ]
+    s=1: [ 2^4*3*7*11 ]
+43.0.s-1.1.1 (D=-7) - 2.844
+=== -7 : 1 --- 43.0.s-1.1.1  (d=1, M=2, levels 1..1, 2.844 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 43)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3*7 ]
+    s=1: [ 2^3*3^2*7^2 ]
+43.0.s-1.1.1 (D=-8) - 2.953
+=== -8 : 1 --- 43.0.s-1.1.1  (d=1, M=2, levels 1..1, 2.953 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 43)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3*7 ]
+    s=1: [ 2^3*3^2*7^2 ]
+43.0.ns-1.1.1 (D=-11) - 1.578
+=== -11 : 1 --- 43.0.ns-1.1.1  (d=1, M=1, levels 1..1, 1.578 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 1849)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.ns-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^3*3*7*11 ]
+    s=1: [ 2^4*3*7*11 ]
+43.0.s-1.1.1 (D=-12) - 3.250
+=== -12 : 1 --- 43.0.s-1.1.1  (d=1, M=2, levels 1..1, 3.250 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 43)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3*7 ]
+    s=1: [ 2^3*3^2*7^2 ]
+43.0.ns-1.1.1 (D=-16) - 1.891
+=== -16 : 1 --- 43.0.ns-1.1.1  (d=1, M=1, levels 1..1, 1.891 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 1849)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.ns-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^3*3*7*11 ]
+    s=1: [ 2^4*3*7*11 ]
+43.0.s-1.1.1 (D=-19) - 2.234
+=== -19 : 1 --- 43.0.s-1.1.1  (d=1, M=2, levels 1..1, 2.234 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 43)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3*7 ]
+    s=1: [ 2^3*3^2*7^2 ]
+43.0.s-1.1.1 (D=-27) - 2.110
+=== -27 : 1 --- 43.0.s-1.1.1  (d=1, M=2, levels 1..1, 2.110 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 43)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3*7 ]
+    s=1: [ 2^3*3^2*7^2 ]
+43.0.s-1.1.1 (D=-28) - 2.437
+=== -28 : 1 --- 43.0.s-1.1.1  (d=1, M=2, levels 1..1, 2.437 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 43)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3*7 ]
+    s=1: [ 2^3*3^2*7^2 ]
+43.0.ns-1.1.1 (D=-67) - 1.594
+=== -67 : 1 --- 43.0.ns-1.1.1  (d=1, M=1, levels 1..1, 1.594 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 1849)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.ns-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^3*3*7*11 ]
+    s=1: [ 2^4*3*7*11 ]
+43.0.s-1.1.1 (D=-163) - 2.781
+=== -163 : 1 --- 43.0.s-1.1.1  (d=1, M=2, levels 1..1, 2.781 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 43)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 43.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3*7 ]
+    s=1: [ 2^3*3^2*7^2 ]
+
+Wrote ellprimaryCM_Ss_ell43.txt, ellprimaryCM_Sslong_ell43.txt and times_ellprimaryCM_Ss_ell43.txt.
+
+============ CM, ell = 43 ============
+g_{s,N}(Q,43), CM:
+  s\N | 1             
+  0   | 3*7           
+  1   | 2*3*7         
+m_{s,N}(Q,43), CM:
+  s\N | 1             
+  0   | 3*7           
+  1   | 2^3*3*7^2     
+
+Growth of g_{s,N}(Q,43) in N:
+  s=0: []
+Growth of g_{s,N}(Q,43) in s (N fixed = 1): [ 2 ]
+
+Images whose g_{s,N}(G) is not divisible by m_{s,N}(Q):
+  [43^1, 43^1]: [ 43.1.ns-1.1.1 (D=-43,t=-1): 2^2*3*7*43, 43.1.ns-43.2.1 (D=-43,t=1): 2*3*7*43, 43.1.ns-43.2.2 (D=-43,t=-43): 2*3*7*43, 43.0.ns-1.1.1 (D=-4,t=1): 2^4*3*7*11, 43.0.ns-1.1.1 (D=-11,t=1): 2^4*3*7*11, 43.0.ns-1.1.1 (D=-16,t=1): 2^4*3*7*11, 43.0.ns-1.1.1 (D=-67,t=1): 2^4*3*7*11 ]
+
+Images attaining m_{s,N}(Q) for every N (row s):
+  s=0: [ 43.1.ns-43.2.1 (D=-43,t=1), 43.1.ns-43.2.2 (D=-43,t=-43) ]
+  s=1: [ 43.0.s-43.3.1 (D=-3,t=1849) ]
+
+Total time: 252.984 s

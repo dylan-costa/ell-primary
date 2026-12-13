@@ -1,0 +1,45 @@
+import EllPrimary
+/-! Run `lake env lean Audit.lean` to list the axioms used by every theorem (expected: only `propext`,
+`Classical.choice`, `Quot.sound`). -/
+open EllPrimary
+#print axioms cartan_mul
+#print axioms det_Amat
+#print axioms Amat_factor
+#print axioms Δ_cartan_mulVec
+#print axioms cartan_fixes_iff_of_unit_β
+#print axioms cartan_fixes_iff_of_unit_α
+#print axioms det_cartan_fixing_β
+#print axioms noncartan_fixes_iff_of_unit_β
+#print axioms noncartan_fixes_iff_of_unit_α
+#print axioms kernel_stabilizer_card
+#print axioms M_odd
+#print axioms M_even_nonsquare
+#print axioms M_two_37
+#print axioms M_two_5
+#print axioms M_two_odd_disc
+#print axioms kernel_trace_ne_zero
+#print axioms kernel_pow_ell
+#print axioms kernel_hom
+#print axioms kernel_coordinate_card
+#print axioms growth_of_step
+#print axioms gcd_generic
+#print axioms gcd_ramified_s0
+#print axioms gcd_ramified_s1
+#print axioms cmfield_bound
+#print axioms noncm_field_bound
+#print axioms ex_cmkernel2_C4
+#print axioms ex_cmkernel2_gamma_not_cartan
+#print axioms ex_cmavalues
+#print axioms ex_cmstrict_table
+#print axioms noncartan_sq
+#print axioms noncartan_fix_det
+#print axioms cm2_exponent_bound
+#print axioms cm3_gcd
+#print axioms trace_cartan
+#print axioms noncartan_fix_det_unit
+#print axioms cmbounds_ii_exponent
+#print axioms cmbounds_ii_dvd
+#print axioms ex_cmkernel2_trace
+#print axioms prop_cmsplit2_N1_m7
+#print axioms prop_cmsplit2_N1_m28
+#print axioms thm_cmmainp2_m16_N1

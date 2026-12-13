@@ -1,0 +1,197 @@
+-19 : -1 --- 19.1.ns-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=1  predicted growth 19^2
+-19 : 1 --- 19.1.ns-19.2.1   d=1 (label level 19)  N0=1  M=2  M_delta=1  predicted growth 19^2
+-19 : -19 --- 19.1.ns-19.2.2   d=1 (label level 19)  N0=1  M=2  M_delta=1  predicted growth 19^2
+-3 : 1 --- 19.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 19^1
+-4 : 1 --- 19.0.ns-1.1.1   d=1 (label level 1)  N0=0  M=1  M_delta=0  predicted growth 19^2
+-7 : 1 --- 19.0.ns-1.1.1   d=1 (label level 1)  N0=0  M=1  M_delta=0  predicted growth 19^2
+-8 : 1 --- 19.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 19^1
+-11 : 1 --- 19.0.ns-1.1.1   d=1 (label level 1)  N0=0  M=1  M_delta=0  predicted growth 19^2
+-12 : 1 --- 19.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 19^1
+-16 : 1 --- 19.0.ns-1.1.1   d=1 (label level 1)  N0=0  M=1  M_delta=0  predicted growth 19^2
+-27 : 1 --- 19.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 19^1
+-28 : 1 --- 19.0.ns-1.1.1   d=1 (label level 1)  N0=0  M=1  M_delta=0  predicted growth 19^2
+-43 : 1 --- 19.0.ns-1.1.1   d=1 (label level 1)  N0=0  M=1  M_delta=0  predicted growth 19^2
+-67 : 1 --- 19.0.s-1.1.1   d=1 (label level 1)  N0=1  M=2  M_delta=oo  predicted growth 19^1
+-163 : 1 --- 19.0.ns-1.1.1   d=1 (label level 1)  N0=0  M=1  M_delta=0  predicted growth 19^2
+
+All 19-adic images computed at least up to level 19^2 (n^CM(Q,19) = 2).
+
+19.1.ns-1.1.1 (D=-19) - 4.281
+=== -19 : -1 --- 19.1.ns-1.1.1  (d=1, M=2, levels 1..2, 4.281 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 361)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  g_{s,N}(G):
+    s=0: [ 2*3^2, 2*3^2*19^2 ]
+    s=1: [ 2^2*3^2*19, 2^2*3^2*19^2 ]
+    s=2: [ 2^2*3^2*19^3 ]
+19.1.ns-19.2.1 (D=-19) - 2.750
+=== -19 : 1 --- 19.1.ns-19.2.1  (d=1, M=2, levels 1..2, 2.750 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 361)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  g_{s,N}(G):
+    s=0: [ 3^2, 3^2*19^2 ]
+    s=1: [ 2*3^2*19, 2*3^2*19^2 ]
+    s=2: [ 2*3^2*19^3 ]
+19.1.ns-19.2.2 (D=-19) - 3.141
+=== -19 : -19 --- 19.1.ns-19.2.2  (d=1, M=2, levels 1..2, 3.141 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 361)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  g_{s,N}(G):
+    s=0: [ 3^2, 3^2*19^2 ]
+    s=1: [ 2*3^2*19, 2*3^2*19^2 ]
+    s=2: [ 2*3^2*19^3 ]
+19.0.s-1.1.1 (D=-3) - 3.718
+=== -3 : 1 --- 19.0.s-1.1.1  (d=1, M=2, levels 1..2, 3.718 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 19)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3^2, 2^2*3^2*19 ]
+    s=1: [ 2^3*3^4, 2^3*3^4*19 ]
+    s=2: [ 2^3*3^4*19^2 ]
+19.0.ns-1.1.1 (D=-4) - 2.999
+=== -4 : 1 --- 19.0.ns-1.1.1  (d=1, M=1, levels 1..2, 2.999 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 361)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.ns-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^3*3^2*5, 2^3*3^2*5*19^2 ]
+    s=1: [ 2^4*3^2*5, 2^4*3^2*5*19^2 ]
+    s=2: [ 2^4*3^2*5*19^2 ]
+19.0.ns-1.1.1 (D=-7) - 3.781
+=== -7 : 1 --- 19.0.ns-1.1.1  (d=1, M=1, levels 1..2, 3.781 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 361)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.ns-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^3*3^2*5, 2^3*3^2*5*19^2 ]
+    s=1: [ 2^4*3^2*5, 2^4*3^2*5*19^2 ]
+    s=2: [ 2^4*3^2*5*19^2 ]
+19.0.s-1.1.1 (D=-8) - 3.203
+=== -8 : 1 --- 19.0.s-1.1.1  (d=1, M=2, levels 1..2, 3.203 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 19)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3^2, 2^2*3^2*19 ]
+    s=1: [ 2^3*3^4, 2^3*3^4*19 ]
+    s=2: [ 2^3*3^4*19^2 ]
+19.0.ns-1.1.1 (D=-11) - 3.328
+=== -11 : 1 --- 19.0.ns-1.1.1  (d=1, M=1, levels 1..2, 3.328 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 361)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.ns-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^3*3^2*5, 2^3*3^2*5*19^2 ]
+    s=1: [ 2^4*3^2*5, 2^4*3^2*5*19^2 ]
+    s=2: [ 2^4*3^2*5*19^2 ]
+19.0.s-1.1.1 (D=-12) - 3.391
+=== -12 : 1 --- 19.0.s-1.1.1  (d=1, M=2, levels 1..2, 3.391 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 19)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3^2, 2^2*3^2*19 ]
+    s=1: [ 2^3*3^4, 2^3*3^4*19 ]
+    s=2: [ 2^3*3^4*19^2 ]
+19.0.ns-1.1.1 (D=-16) - 3.500
+=== -16 : 1 --- 19.0.ns-1.1.1  (d=1, M=1, levels 1..2, 3.500 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 361)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.ns-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^3*3^2*5, 2^3*3^2*5*19^2 ]
+    s=1: [ 2^4*3^2*5, 2^4*3^2*5*19^2 ]
+    s=2: [ 2^4*3^2*5*19^2 ]
+19.0.s-1.1.1 (D=-27) - 3.734
+=== -27 : 1 --- 19.0.s-1.1.1  (d=1, M=2, levels 1..2, 3.734 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 19)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3^2, 2^2*3^2*19 ]
+    s=1: [ 2^3*3^4, 2^3*3^4*19 ]
+    s=2: [ 2^3*3^4*19^2 ]
+19.0.ns-1.1.1 (D=-28) - 3.797
+=== -28 : 1 --- 19.0.ns-1.1.1  (d=1, M=1, levels 1..2, 3.797 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 361)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.ns-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^3*3^2*5, 2^3*3^2*5*19^2 ]
+    s=1: [ 2^4*3^2*5, 2^4*3^2*5*19^2 ]
+    s=2: [ 2^4*3^2*5*19^2 ]
+19.0.ns-1.1.1 (D=-43) - 5.469
+=== -43 : 1 --- 19.0.ns-1.1.1  (d=1, M=1, levels 1..2, 5.469 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 361)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.ns-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^3*3^2*5, 2^3*3^2*5*19^2 ]
+    s=1: [ 2^4*3^2*5, 2^4*3^2*5*19^2 ]
+    s=2: [ 2^4*3^2*5*19^2 ]
+19.0.s-1.1.1 (D=-67) - 4.843
+=== -67 : 1 --- 19.0.s-1.1.1  (d=1, M=2, levels 1..2, 4.843 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 19)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.s-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^2*3^2, 2^2*3^2*19 ]
+    s=1: [ 2^3*3^4, 2^3*3^4*19 ]
+    s=2: [ 2^3*3^4*19^2 ]
+19.0.ns-1.1.1 (D=-163) - 3.813
+=== -163 : 1 --- 19.0.ns-1.1.1  (d=1, M=1, levels 1..2, 3.813 s) ===
+  stable: false   row ratios for s=0..M: []   (predicted 361)
+  Theorem 5.11(iii) for s >= d: OK
+  Theorem 5.11(ii), g_{s,d}*ell^(N-d) | g_{s,N}: OK
+  closed form for 19.0.ns-1.1.1 : OK
+  g_{s,N}(G):
+    s=0: [ 2^3*3^2*5, 2^3*3^2*5*19^2 ]
+    s=1: [ 2^4*3^2*5, 2^4*3^2*5*19^2 ]
+    s=2: [ 2^4*3^2*5*19^2 ]
+
+Wrote ellprimaryCM_Ss_ell19.txt, ellprimaryCM_Sslong_ell19.txt and times_ellprimaryCM_Ss_ell19.txt.
+
+============ CM, ell = 19 ============
+g_{s,N}(Q,19), CM:
+  s\N | 1              2             
+  0   | 3^2            3^2*19        
+  1   | 2*3^2          2*3^2*19      
+  2   | .              2*3^2*19^2    
+m_{s,N}(Q,19), CM:
+  s\N | 1              2             
+  0   | 3^2            2^2*3^2*19    
+  1   | 2*3^2*19       2*3^2*19^2    
+  2   | .              2*3^2*19^3    
+
+Growth of g_{s,N}(Q,19) in N:
+  s=0: [ 19 ]
+  s=1: [ 19 ]
+Growth of g_{s,N}(Q,19) in s (N fixed = 2): [ 2, 19 ]
+
+Images whose g_{s,N}(G) is not divisible by m_{s,N}(Q):
+  [19^0, 19^2]: [ 19.1.ns-1.1.1 (D=-19,t=-1): 2*3^2*19^2, 19.1.ns-19.2.1 (D=-19,t=1): 3^2*19^2, 19.1.ns-19.2.2 (D=-19,t=-19): 3^2*19^2 ]
+  [19^1, 19^1]: [ 19.0.s-1.1.1 (D=-3,t=1): 2^3*3^4, 19.0.ns-1.1.1 (D=-4,t=1): 2^4*3^2*5, 19.0.ns-1.1.1 (D=-7,t=1): 2^4*3^2*5, 19.0.s-1.1.1 (D=-8,t=1): 2^3*3^4, 19.0.ns-1.1.1 (D=-11,t=1): 2^4*3^2*5, 19.0.s-1.1.1 (D=-12,t=1): 2^3*3^4, 19.0.ns-1.1.1 (D=-16,t=1): 2^4*3^2*5, 19.0.s-1.1.1 (D=-27,t=1): 2^3*3^4, 19.0.ns-1.1.1 (D=-28,t=1): 2^4*3^2*5, 19.0.ns-1.1.1 (D=-43,t=1): 2^4*3^2*5, 19.0.s-1.1.1 (D=-67,t=1): 2^3*3^4, 19.0.ns-1.1.1 (D=-163,t=1): 2^4*3^2*5 ]
+  [19^1, 19^2]: [ 19.0.s-1.1.1 (D=-3,t=1): 2^3*3^4*19, 19.0.s-1.1.1 (D=-8,t=1): 2^3*3^4*19, 19.0.s-1.1.1 (D=-12,t=1): 2^3*3^4*19, 19.0.s-1.1.1 (D=-27,t=1): 2^3*3^4*19, 19.0.s-1.1.1 (D=-67,t=1): 2^3*3^4*19 ]
+  [19^2, 19^2]: [ 19.0.s-1.1.1 (D=-3,t=1): 2^3*3^4*19^2, 19.0.ns-1.1.1 (D=-4,t=1): 2^4*3^2*5*19^2, 19.0.ns-1.1.1 (D=-7,t=1): 2^4*3^2*5*19^2, 19.0.s-1.1.1 (D=-8,t=1): 2^3*3^4*19^2, 19.0.ns-1.1.1 (D=-11,t=1): 2^4*3^2*5*19^2, 19.0.s-1.1.1 (D=-12,t=1): 2^3*3^4*19^2, 19.0.ns-1.1.1 (D=-16,t=1): 2^4*3^2*5*19^2, 19.0.s-1.1.1 (D=-27,t=1): 2^3*3^4*19^2, 19.0.ns-1.1.1 (D=-28,t=1): 2^4*3^2*5*19^2, 19.0.ns-1.1.1 (D=-43,t=1): 2^4*3^2*5*19^2, 19.0.s-1.1.1 (D=-67,t=1): 2^3*3^4*19^2, 19.0.ns-1.1.1 (D=-163,t=1): 2^4*3^2*5*19^2 ]
+
+Images attaining m_{s,N}(Q) for every N (row s):
+  s=0: []
+  s=1: [ 19.1.ns-19.2.1 (D=-19,t=1), 19.1.ns-19.2.2 (D=-19,t=-19) ]
+  s=2: [ 19.1.ns-19.2.1 (D=-19,t=1), 19.1.ns-19.2.2 (D=-19,t=-19) ]
+
+Total time: 58.438 s
